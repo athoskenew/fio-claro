@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="fio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Bitola de Fio, Disjuntor e Queda de Tensão (NBR 5410) | Fio Claro</title>
+  <meta name="description" content="Descubra a bitola de fio de cobre ideal, o disjuntor correto e a queda de tensão pela NBR 5410 para chuveiro, ar-condicionado e tomadas em 127 V e 220 V.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/fio/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/fio/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/fio/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/fio/visual.js?v=2.0.0" defer></script>
+  <script src="/fio/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Fio Claro",
+    "url": "https://ferramentasonline.site/fio/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de bitola de fio de cobre, disjuntor e queda de tensão pela ABNT NBR 5410 para circuitos residenciais em 127 V e 220 V.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/fio/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 3L6 13.5h5.5L10.5 21 18 10.5h-5.5L13.5 3z" fill="currentColor"/></svg></span><span>Fio Claro</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="https://ferramentasonline.site/">Todas as ferramentas</a>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <section class="intro">
+    <h1>Fio Claro</h1>
+    <p class="lead">Calcule a bitola de fio, o disjuntor e a queda de tensão (ABNT NBR 5410) ou veja quantos watts cada cabo aguenta.</p>
+  </section>
+
+  <section class="bench" aria-label="Calculadora de bitola de fio e disjuntor">
+    <div class="bench-mode">
+      <ct-segmented id="modo-seg" label="Modo de cálculo" value="bitola">
+        <option value="bitola">Bitola e disjuntor</option>
+        <option value="cap">Quantos watts aguenta?</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="bench-in">
+        <div id="panel-bitola" class="fields">
+          <ct-field id="f-pot" label="Potência do aparelho ou circuito (W)" value="5500" inputmode="decimal"></ct-field>
+          <div class="row2">
+            <ct-select id="f-tensao" label="Tensão da rede" value="220">
+              <option value="220">220 V</option>
+              <option value="127">127 V</option>
+            </ct-select>
+            <ct-field id="f-dist" label="Distância do quadro (m)" value="15" inputmode="decimal"></ct-field>
+          </div>
+          <ct-select id="f-tipo" label="Tipo de circuito (mínimo NBR 5410)" value="tue">
+            <option value="tue">Chuveiro / Ar / Tomada específica (mín. 2,5 mm²)</option>
+            <option value="tug">Tomadas de uso geral (mín. 2,5 mm²)</option>
+            <option value="ilum">Iluminação (mín. 1,5 mm²)</option>
+          </ct-select>
+        </div>
+
+        <div id="panel-cap" class="fields" hidden>
+          <ct-select id="c-bitola" label="Bitola do fio de cobre" value="2.5">
+            <option value="1.5">1,5 mm² (Iluminação)</option>
+            <option value="2.5">2,5 mm² (Tomadas)</option>
+            <option value="4">4,0 mm² (Chuveiro / Ar)</option>
+            <option value="6">6,0 mm² (Chuveiro 7500 W)</option>
+            <option value="10">10,0 mm² (Alimentação / Chuveiro 127 V)</option>
+            <option value="16">16,0 mm² (Ramal principal)</option>
+            <option value="25">25,0 mm² (Entrada / Quadro)</option>
+          </ct-select>
+          <div class="row2">
+            <ct-select id="c-tensao" label="Tensão da rede" value="220">
+              <option value="220">220 V</option>
+              <option value="127">127 V</option>
+            </ct-select>
+            <ct-field id="c-dist" label="Distância do circuito (m)" value="15" inputmode="decimal"></ct-field>
+          </div>
+        </div>
+
+        <div class="actions no-print">
+          <ct-button id="btn-copiar" variant="primary">Copiar resumo</ct-button>
+          <ct-button id="btn-limpar" variant="soft">Restaurar exemplo</ct-button>
+        </div>
+      </div>
+
+      <div class="bench-out" aria-live="polite">
+        <div class="hero-card">
+          <span class="kicker" id="res-kicker">Bitola mínima recomendada (cobre PVC 70 °C)</span>
+          <strong class="hero-val" id="res-hero">4 mm² · Disj. 32 A</strong>
+          <p class="hero-sub" id="res-sub"></p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><span class="mk" id="m1-k">Corrente do circuito (Ib)</span><strong class="mv" id="m1-v">25,00 A</strong><span class="ms" id="m1-s"></span></div>
+          <div class="metric"><span class="mk" id="m2-k">Disjuntor DIN indicado</span><strong class="mv" id="m2-v">32 A</strong><span class="ms" id="m2-s"></span></div>
+          <div class="metric"><span class="mk" id="m3-k">Capacidade do cabo (Iz)</span><strong class="mv" id="m3-v">32,0 A</strong><span class="ms" id="m3-s"></span></div>
+          <div class="metric"><span class="mk" id="m4-k">Queda de tensão (ΔV)</span><strong class="mv" id="m4-v">1,47%</strong><span class="ms" id="m4-s"></span></div>
+        </div>
+
+        <div class="fig-wrap">
+          <svg id="fig" role="img" aria-label="Gráfico de coordenação de corrente e queda de tensão NBR 5410"></svg>
+        </div>
+        <p class="split-note" id="res-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guias" class="guides">
+    <h2>Guias práticos de elétrica residencial</h2>
+    <ul class="glist">
+      <li><a href="/fio/qual-bitola-de-fio-usar-para-chuveiro-eletrico/"><strong>Qual bitola de fio usar para chuveiro elétrico (5500 W a 7800 W)</strong><span>Tabela pronta para 127 V e 220 V com disjuntor recomendado e cuidados com a distância.</span></a></li>
+      <li><a href="/fio/tabela-bitola-de-fio-e-disjuntor-nbr-5410/"><strong>Tabela completa de bitola de fio e disjuntor (ABNT NBR 5410)</strong><span>Corrente máxima (Iz), disjuntor indicado e uso recomendado de 1,5 mm² a 25 mm².</span></a></li>
+      <li><a href="/fio/fio-2-5mm-aguenta-quantos-watts-127v-e-220v/"><strong>Fio 2,5 mm² aguenta quantos watts em 127 V e 220 V?</strong><span>Veja o limite real com disjuntor de 20 A e quais aparelhos exigem circuito dedicado.</span></a></li>
+      <li><a href="/fio/como-calcular-queda-de-tensao-em-cabos-eletricos/"><strong>Como calcular queda de tensão em cabos elétricos</strong><span>Fórmula exata com resistividade do cobre, limite de 4% da NBR 5410 e exemplos por distância.</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <div class="links">
+    <a href="https://ferramentasonline.site/energia/">Calculadora de Energia</a>
+    <a href="https://ferramentasonline.site/iluminacao/">Iluminação Clara</a>
+    <a href="https://ferramentasonline.site/btu/">BTU Claro</a>
+    <a href="https://ferramentasonline.site/solar/">Solar Claro</a>
+    <a href="https://ferramentasonline.site/">Ver todas as ferramentas</a>
+  </div>
+  <div class="fine"><span>Fio Claro — Simulador informativo baseado na ABNT NBR 5410. Sem cadastro, sem envio de dados e sem armazenamento local.</span></div>
+</div></footer>
+</body>
+</html>
